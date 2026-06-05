@@ -1,0 +1,60 @@
+body{
+  font-family: "Finlandica Headline", sans-serif;
+  background-color: rgb(156, 202, 202);
+  margin: 20px auto;
+  text-align: center;
+  max-width: 50%;
+}  
+
+h1{
+    color: white;
+}
+
+button{
+    padding: 9px 12px;
+    margin: 5px;
+    cursor: pointer;
+    background-color: rgb(124, 189, 168);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    transition: .5s all ease;
+}
+button:hover{
+    background-color: rgb(168, 231, 211);
+}
+
+form{
+    margin-top: 20px;
+}
+
+label{
+    display: block;
+    margin-bottom: 5px;
+}
+
+input,textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+    font-size: 20px;
+}
+
+ul{
+    list-style: none;
+    padding: 0px;
+}
+
+.itemItem{
+    background-color: rgb(215, 249, 238);
+    border: 1px solid rgb(186, 186, 249);
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.editForm{
+    display: none;
+    margin-top: 10px;
+}
